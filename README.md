@@ -145,6 +145,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/rickymahto22/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rickymahto22/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rickymahto22/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/rickymahto22/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rickymahto22/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rickymahto22/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2336-smallest-number-in-infinite-set](https://github.com/rickymahto22/Leetcode/tree/master/2336-smallest-number-in-infinite-set) |
@@ -408,6 +409,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rickymahto22/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rickymahto22/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rickymahto22/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/rickymahto22/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/rickymahto22/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/rickymahto22/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/rickymahto22/Leetcode/tree/master/2409-count-days-spent-together) |
@@ -585,6 +587,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rickymahto22/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rickymahto22/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rickymahto22/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/rickymahto22/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rickymahto22/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rickymahto22/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rickymahto22/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
