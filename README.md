@@ -221,6 +221,7 @@
 | [0012-integer-to-roman](https://github.com/rickymahto22/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rickymahto22/Leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/rickymahto22/Leetcode/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/rickymahto22/Leetcode/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/rickymahto22/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rickymahto22/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/rickymahto22/Leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -866,4 +867,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rickymahto22/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rickymahto22/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
