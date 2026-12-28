@@ -112,6 +112,7 @@
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rickymahto22/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/rickymahto22/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/rickymahto22/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rickymahto22/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -180,6 +181,7 @@
 | [2256-minimum-average-difference](https://github.com/rickymahto22/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2538-minimum-cost-to-make-array-equal](https://github.com/rickymahto22/Leetcode/tree/master/2538-minimum-cost-to-make-array-equal) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rickymahto22/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rickymahto22/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
